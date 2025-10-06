@@ -1,0 +1,6 @@
+@DOTNET_EstudandoCsharp_HostAddress = http://localhost:5031
+
+GET {{DOTNET_EstudandoCsharp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
